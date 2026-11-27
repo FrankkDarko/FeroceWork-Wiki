@@ -47,3 +47,5 @@ L'administrateur règle la **base hebdomadaire contractuelle** de chaque salari�
 ## Exports
 
 Depuis la page équipe : le récapitulatif mensuel d'un salarié s'exporte en **PDF** et en **Excel**.
+
+Pour plusieurs salariés à la fois, le bouton **Plusieurs salariés**, à côté de PDF et Excel, ouvre la liste de l'équipe : cochez les salariés voulus (ou **tout sélectionner**), puis **PDF** ou **Excel**. Vous recevez un fichier **.zip** avec le récapitulatif du **mois affiché** pour chaque salarié coché, un fichier par personne.

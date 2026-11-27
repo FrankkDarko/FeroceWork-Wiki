@@ -21,13 +21,13 @@ Au fil du temps, FeroceWork s'est enrichi d'un volet RH complet : saisie des hor
 - **Recherche SSCC** — un scan suffit pour répondre à « où est ce carton ? » : statut, parcours complet et contenu détaillé de n'importe quelle caisse.
 - **Incomplets** — suivi des sachets incomplets constatés en réception, de leur mise en stock jusqu'à leur rattachement à une commande.
 - **Préparation de commandes** — les commandes du jour lues dans Shopify (ou un export CSV), transformées en documents de terrain : listing, picking par famille de produits, fichier d'étiquettes Chronopost et factures à code-barres, une page par commande.
-- **Semaine** — ce qu'il faut préparer dans les trois semaines à venir, jour de préparation par jour de préparation, avec un récapitulatif par mail chaque dimanche.
-- **Exports** — CSV, Excel et PDF sur les livraisons et réceptions, avec options de mise en page (regroupement, tri) mémorisées par utilisateur.
+- **Semaine** — ce qu'il faut préparer dans les 14 prochains jours de préparation, jour par jour, avec un récapitulatif par mail chaque dimanche.
+- **Exports** — CSV, Excel et PDF sur les livraisons, réceptions et inventaires, avec options de mise en page (regroupement, tri) mémorisées par utilisateur, et téléchargement de plusieurs documents d'un coup dans un .zip.
 
 ### RH et équipe
 - **Horaires** — saisie des heures jour par jour, horaire type pré-rempli, calcul automatique de la cible mensuelle, des heures supplémentaires et du solde reporté.
 - **Congés et absences** — demandes de congé (journée, demi-journée ou période) avec circuit d'approbation par les managers, et impact automatique sur le calcul des heures.
-- **Exports RH** — récapitulatifs mensuels par salarié en PDF et Excel.
+- **Exports RH** — récapitulatifs mensuels par salarié en PDF et Excel, un salarié ou plusieurs d'un coup (.zip).
 
 ### Administration
 - **4 rôles** (utilisateur, logistique, manager, administrateur) avec permissions granulaires, appliquées côté serveur.

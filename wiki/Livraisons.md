@@ -63,6 +63,12 @@ Trois formats depuis la fiche :
 
 Si la livraison comporte des sachets incomplets, un bandeau propose en plus un export (CSV et PDF) limité aux incomplets de cette livraison.
 
+### Télécharger plusieurs livraisons d'un coup
+
+Depuis la **liste** des livraisons (sur ordinateur), cochez les livraisons voulues — ou la case d'en-tête pour **tout sélectionner** — puis choisissez **CSV**, **Excel** ou **PDF**. Vous recevez un fichier **.zip** avec un fichier par livraison, identique à celui de la fiche. Le PDF reprend les options de la fiche (regroupement, tri), réglables depuis la roue dentée à côté du bouton.
+
+Le .zip porte le format et la date dans son nom ; à l'intérieur, chaque fichier garde le nom qu'il aurait depuis la fiche. Jusqu'à 200 documents par téléchargement.
+
 ## Rechercher dans les livraisons
 
 La liste des livraisons offre une recherche sur la référence et le fournisseur, ainsi qu'un filtre de statut (Toutes / En cours / Clôturées). Les filtres sont inscrits dans l'adresse de la page : vous pouvez mettre une vue en favori ou l'envoyer à un collègue.

@@ -4,7 +4,7 @@
 
 ## À quoi ça sert
 
-L'écran **Semaine** (menu OPS) annonce ce qu'il faudra préparer dans les trois semaines à venir, **jour de préparation par jour de préparation** : nombre de commandes, nombre d'articles, répartition par type de viande et détail des pièces. Il lit les commandes Shopify **en lecture seule** : il ne peut rien modifier dans la boutique, et aucun nom ni adresse de client n'est affiché ni stocké.
+L'écran **Semaine** (menu OPS) annonce ce qu'il faudra préparer dans les **14 prochains jours de préparation, à partir d'aujourd'hui**, **jour de préparation par jour de préparation** : nombre de commandes, nombre d'articles, répartition par type de viande et détail des pièces. Il lit les commandes Shopify **en lecture seule** : il ne peut rien modifier dans la boutique, et aucun nom ni adresse de client n'est affiché ni stocké.
 
 Chaque dimanche soir, un **récapitulatif par mail** reprend les mêmes chiffres pour les destinataires choisis. Une version allégée, le **mail Chrono**, annonce au transporteur le nombre de colis par jour.
 
@@ -25,13 +25,15 @@ Chaque dimanche soir, un **récapitulatif par mail** reprend les mêmes chiffres
 
 Rien ne part le week-end : un départ qui tomberait un samedi ou un dimanche **recule au vendredi**. Le vendredi réunit donc les livraisons France du samedi au lundi et les livraisons BELUX du dimanche au mardi.
 
+Les jours restent regroupés par semaine, avec leur numéro et leur sous-total, et un **total des 14 jours** (prévu et estimation) s'affiche en tête. Un mercredi, par exemple, on lit du mercredi au mardi de la semaine N+2 : les jours déjà passés de la semaine en cours ne s'affichent plus. Le mail du dimanche, lui, annonce toujours des semaines complètes.
+
 Sous le nom du jour, les livraisons servies sont rappelées en petit, une par date et par destination — « livr. samedi 3 oct. · 196 cdes », « BELUX livr. mardi 6 oct. · 1 cde » — pour recouper avec Shopify. Un jour de semaine **sans rien à préparer** apparaît grisé.
 
 > 💡 Les semaines sont bornées par le jour de préparation : une livraison du lundi appartient à la semaine du vendredi où on la monte. Le total d'une semaine dit donc ce qu'on prépare cette semaine-là ; il ne se recoupe pas exactement avec Shopify filtré par date de livraison.
 
 ## Semaine en cours et semaines à venir
 
-- **Semaine en cours** : les commandes sont posées, on affiche le **réel**, sans majoration.
+- **Semaine en cours** (ses jours restants) : les commandes sont posées, on affiche le **réel**, sans majoration.
 - **Semaines suivantes** : elles se remplissent encore. Un abonnement ne crée sa commande que quelques jours avant la livraison, donc trois nombres sont donnés :
   - le **prévu** : les commandes déjà passées **plus** les renouvellements d'abonnement annoncés ;
   - l'**estimation** : le prévu majoré, pour couvrir les nouveaux abonnés et les commandes hors abonnement ;

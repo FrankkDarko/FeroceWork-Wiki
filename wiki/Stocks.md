@@ -14,7 +14,7 @@ Le stock se suit par **produit, éleveur et lot**, en **pièces** — la même m
 
 - Les **travées** sont désignées par une lettre, les **positions** le long de la travée par un chiffre : « A3 », comme on le dit sur le terrain.
 - Les travées le long des murs ont deux niveaux, **sol** et **étage** ; celles du milieu n'ont que le sol.
-- La **chambre froide extérieure** apparaît comme un conteneur unique avec son niveau de remplissage global.
+- La **chambre froide extérieure** a son propre plan : **16 emplacements sur 2 rangées de 8**, de A1 à H1 et de A2 à H2. Comme les deux chambres ont des A1, B1…, les derniers mouvements indiquent la chambre à côté du code.
 - Un emplacement partagé entre plusieurs produits l'annonce clairement ; le détail complet s'affiche au survol.
 - Un emplacement sans capacité renseignée n'affiche pas de jauge, plutôt que de faire semblant d'être plein.
 

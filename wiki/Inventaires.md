@@ -68,3 +68,9 @@ Trois formats sont disponibles depuis la fiche :
 - **CSV** — une ligne par comptage, avec le SSCC, le type, les corrections, la date et l'opérateur.
 
 Les exports contiennent toujours **tous** les comptages, même quand l'écran n'affiche que les plus récents.
+
+### Télécharger plusieurs inventaires d'un coup
+
+Depuis la **liste** des inventaires (sur ordinateur), cochez les inventaires voulus — ou la case d'en-tête pour **tout sélectionner** — puis choisissez **CSV**, **Excel** ou **PDF**. Vous recevez un fichier **.zip** avec un fichier par inventaire, identique à celui de la fiche.
+
+Le .zip porte le format et la date dans son nom ; à l'intérieur, chaque fichier garde le nom qu'il aurait depuis la fiche. Jusqu'à 200 documents par téléchargement.

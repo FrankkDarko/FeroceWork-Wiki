@@ -79,3 +79,11 @@ Trois formats sont disponibles depuis la fiche :
 - **PDF** — avec un panneau d'options : regrouper par produit, trier par éleveur et/ou par lot. Vos options sont mémorisées pour la prochaine fois.
 
 Les exports contiennent toujours **toutes** les caisses, même quand l'écran n'affiche que les plus récentes.
+
+### Télécharger plusieurs réceptions d'un coup
+
+Depuis la **liste** des réceptions (sur ordinateur), cochez les réceptions voulues — ou la case d'en-tête pour **tout sélectionner** — puis choisissez **CSV**, **Excel** ou **PDF** dans la barre qui apparaît. Vous recevez un fichier **.zip** avec un fichier par réception, identique à celui du bouton « Télécharger » de la fiche.
+
+Pour le PDF, la roue dentée à côté du bouton ouvre les mêmes options que sur la fiche (regrouper par produit, trier par éleveur ou par lot) : un réglage fait d'un côté vaut pour l'autre.
+
+Le .zip porte le format et la date dans son nom ; à l'intérieur, chaque fichier garde le nom qu'il aurait depuis la fiche. Jusqu'à 200 documents par téléchargement.
